@@ -3,6 +3,7 @@
 ### In this project:
 - Tech/Team lead
 - Full HD 4k superultragigamega back-end java dev
+- Develop back-end part(Fibonacci calculating, threads, )
 
 XFnet, a Java backend developer, demonstrates proficiency in the following areas:
 - Strong command of Java programming language, specializing in backend development with expertise in Spring Boot and Hibernate frameworks.
