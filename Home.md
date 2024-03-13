@@ -35,7 +35,7 @@ java Main
 - For n = 6, the result is 8.
 
 ## Integration
-You can integrate this code into your own projects to calculate Fibonacci numbers programmatically. The `Main` class can be used as a library, or you can create a user interface around it.
+You can integrate this code into your own projects to calculate Fibonacci numbers programmatically. The `Fibonacci` class can be used as a library, or you can create a user interface around it.
 
 ## Contributing
 Feel free to contribute to this project by opening issues or submitting pull requests. Your contributions are welcome!
